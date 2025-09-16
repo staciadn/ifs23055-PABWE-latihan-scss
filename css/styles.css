@@ -1,0 +1,102 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f7ede2;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.portfolio {
+  display: flex;
+  max-width: 1100px;
+  margin: 20px auto;
+  background: white;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.left {
+  width: 35%;
+  background: #d89c7a;
+  color: white;
+  padding: 30px;
+}
+.left .profile {
+  text-align: center;
+}
+.left .profile img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid white;
+}
+.left .profile h1 {
+  margin: 15px 0 5px;
+  font-size: 22px;
+}
+.left .profile p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+.left .info {
+  margin: 20px 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.left .section {
+  margin-bottom: 20px;
+}
+.left .section h2 {
+  border-bottom: 2px solid white;
+  padding-bottom: 5px;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+.left .section ul {
+  list-style: none;
+  padding: 0;
+  font-size: 14px;
+}
+.left .section ul li {
+  margin-bottom: 8px;
+}
+
+.right {
+  width: 65%;
+  padding: 30px;
+}
+.right .section {
+  margin-bottom: 30px;
+}
+.right .section h2 {
+  color: #d89c7a;
+  font-size: 18px;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #d89c7a;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+.right .section ul {
+  list-style: none;
+  padding: 0;
+}
+.right .section ul li {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #666;
+}
+.right .section ul li b {
+  color: #333;
+}
+.right .portfolio-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.right .portfolio-gallery img {
+  width: 100%;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/*# sourceMappingURL=styles.css.map */

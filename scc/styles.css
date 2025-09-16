@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f8f9fa;
+}
+
+header {
+  background: #007bff;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.about {
+  text-align: center;
+  padding: 2rem;
+}
+.about .profile-pic {
+  width: 120px;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+}
+
+section {
+  padding: 1.5rem;
+}
+
+.projects {
+  display: flex;
+  gap: 1rem;
+}
+.projects .card {
+  flex: 1;
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/*# sourceMappingURL=styles.css.map */
